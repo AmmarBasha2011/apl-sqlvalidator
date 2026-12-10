@@ -3,7 +3,7 @@
  "package": "sqlvalidator",
  "version": "1.0.0",
  "title": "مكتبة sqlvalidator للغة APL",
- "description": "مكتبة sqlvalidator للغة APL. كلمات عربية للغة APL تلف حزمة sqlvalidator.",
+ "description": "تدقيق استعلامات SQL صياغيًا ودلاليًا بأسماء عربية: الصياغة والتنسيق.",
  "entry": "sqlvalidator_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
